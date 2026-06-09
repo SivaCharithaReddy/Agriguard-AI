@@ -215,6 +215,9 @@ Farmer Guidance
 * Smart Farming Organizations
 
 ---
+<img width="444" height="688" alt="Screenshot 2026-04-17 105305" src="https://github.com/user-attachments/assets/df32335c-f3a8-4ef9-8061-141a9a6d2326" />
+<img width="442" height="622" alt="Screenshot 2026-04-17 105322" src="https://github.com/user-attachments/assets/8c996af8-dc18-4e55-b0c0-429ea08a02a2" />
+
 
 ## 🤝 Contributors
 
