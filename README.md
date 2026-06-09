@@ -205,17 +205,6 @@ Farmer Guidance
 
 ---
 
-## 📸 Screenshots
-
-Add screenshots of:
-
-* Home Page
-* Disease Detection Page
-* Prediction Results
-* AI Chatbot Interface
-* Dashboard
-
----
 
 ## 👩‍🌾 Target Users
 
@@ -236,9 +225,6 @@ Add screenshots of:
 * Frontend Developer
 * Data Analyst
 
-(Add your team member names here)
-
----
 
 ## 📜 License
 
